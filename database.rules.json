@@ -1,0 +1,14 @@
+{
+  "rules": {
+    "rooms": {
+      "$room": {
+        ".read": "auth != null",
+        "peers": {
+          "$peer": {
+            ".write": "auth != null && $peer.beginsWith(auth.uid)"
+          }
+        }
+      }
+    }
+  }
+}
