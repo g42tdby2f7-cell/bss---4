@@ -1,15 +1,11 @@
-// Firebase 콘솔 → 프로젝트 설정 → 내 앱(웹) → "SDK 설정 및 구성"에 나오는 firebaseConfig 값을 아래에 붙여 넣으세요.
-// databaseURL 은 Realtime Database를 만든 뒤에 나오는 주소예요 (예: https://프로젝트이름-default-rtdb.asia-southeast1.firebasedatabase.app).
-// 값을 넣지 않고 null 그대로 두면, 로그인·친구 대전 없이 이 기기에만 저장되는 혼자 하기 모드로 돌아가요.
-window.FIREBASE_CONFIG = null;
-/* 예시
+// 원소 대전쟁 Firebase 설정 (프로젝트: element-wars-fc362)
+// 이 값들은 웹 앱 식별용이라 공개돼도 괜찮아요. 실제 보호는 Firestore·Realtime Database 보안 규칙이 해요.
 window.FIREBASE_CONFIG = {
-  apiKey: "AIza....",
-  authDomain: "my-element-wars.firebaseapp.com",
-  databaseURL: "https://my-element-wars-default-rtdb.asia-southeast1.firebasedatabase.app",
-  projectId: "my-element-wars",
-  storageBucket: "my-element-wars.appspot.com",
-  messagingSenderId: "1234567890",
-  appId: "1:1234567890:web:abcdef"
+  apiKey: "AIzaSyDJuL8-a74nab49hUGnQTmRkQkQBWX7ECw",
+  authDomain: "element-wars-fc362.firebaseapp.com",
+  databaseURL: "https://element-wars-fc362-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "element-wars-fc362",
+  storageBucket: "element-wars-fc362.firebasestorage.app",
+  messagingSenderId: "262986972166",
+  appId: "1:262986972166:web:450aa63dde1f5e07111787"
 };
-*/
